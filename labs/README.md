@@ -109,8 +109,8 @@
 
 | Name        | Value                                                                    |
 | :---------- | :----------------------------------------------------------------------- |
-| Name        | L8 - STL Vectors                                    |
-| Description |  This program will ...                                  |
+| Name        | L8 - Vectors                                    |
+| Description | Uses vectors to remove known animal sounds from a recording and print what the fox says; converts numbers between decimal, binary, octal, and hexadecimal.                                  |
 | Due Date    | 20-Nov-26                                                                |
 | Status      | Complete                                                               |
 | Self Grade  | 100/100                                                                  |
@@ -123,7 +123,7 @@
 | Name        | L9 - Recursion                                    |
 | Description |  This program will ...                                  |
 | Due Date    | 30-Nov-26                                                                |
-| Status      | Complete                                                               |
+| Status      | -                                                               |
 | Self Grade  | 100/100                                                                  |
 | Notes       | typed the given code stub; fixed all the fixmes; submitted screenshots of manual tests that were run.    |
 
