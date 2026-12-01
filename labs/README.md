@@ -121,9 +121,9 @@
 | Name        | Value                                                                    |
 | :---------- | :----------------------------------------------------------------------- |
 | Name        | L9 - Recursion                                    |
-| Description |  This program will ...                                  |
+| Description |  Uses a recursive function and a pointer to sum the hailstone sequence of n.                                  |
 | Due Date    | 30-Nov-26                                                                |
-| Status      | -                                                               |
+| Status      | Completed                                                               |
 | Self Grade  | 100/100                                                                  |
 | Notes       | typed the given code stub; fixed all the fixmes; submitted screenshots of manual tests that were run.    |
 
