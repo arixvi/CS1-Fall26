@@ -151,8 +151,8 @@
 | Name        | Value                                                                                                                            |
 | :---------- | :------------------------------------------------------------------------------------------------------------------------------- |
 | Name        | A9 - Recursion                                                                                                                       |
-| Description | -                                                                                                    |
-| Due Date    | 30-Nov-2026                                                                                                                         |
+| Description | Uses a recursive factorial function and a pointer to print the last digit on N.                                                                                                      |
+| Due Date    | 02-Dec-2026                                                                                                                         |
 | Status      | Completed                                                                                                                      |
 | Self Grade  | 100/100                                                                                                                          |
 | Notes       | completed all the requirements and tested program many times; solution accepted by kattis; screenshot found in the same location; README updated |
