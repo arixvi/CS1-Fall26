@@ -137,8 +137,8 @@
 | Name        | Value                                                                                                                            |
 | :---------- | :------------------------------------------------------------------------------------------------------------------------------- |
 | Name        | A8 - STL Vector                                                                                                                   |
-| Description | -                                                                                                    |
-| Due Date    | 20-Nov-2026                                                                                                                         |
+| Description | Multiple Choice grades and sorts student answers, and Testing LEDs finds the earliest time an LED was off. Both use vectors, a dynamic vector pointer, and doctest.                                                                                                    |
+| Due Date    | 23-Nov-2026                                                                                                                         |
 | Status      | Completed                                                                                                                      |
 | Self Grade  | 100/100                                                                                                                          |
 | Notes       | completed all the requirements and tested program many times; solution accepted by kattis; screenshot found in the same location; README updated |

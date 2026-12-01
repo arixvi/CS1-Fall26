@@ -1,0 +1,7 @@
+accepted: 1
+cpu_limit: 2 seconds
+difficulty: '1.5'
+mem_limit: 1024 MB
+problemid: testingleds
+submissions: 1
+title: Testing LEDs
