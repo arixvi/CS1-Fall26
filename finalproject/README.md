@@ -9,16 +9,30 @@
 | **Mav Username**    | amurillo                                       |
 | **GitHub Username** | arixvi                                     |
 
-## Final Project
+
+<br>
+<br>
+<br>
+
+
+
+
+# Final Project
 
 
 
 | Name        | Value                                                                                         |
 | :---------- | :-------------------------------------------------------------------------------------------- |
 | Name        | Final Project - Password Strength Meter                                                                                |
-| Description | Final Project in C++ for a password strength meter.                                                        |
+| Description | A program that checks how strong a password is. The password is rejected if it is shorter than 8 characters or if it appears in the top 100,000 most common passwords list. It gets a score out of 5 and a grade from weak to excellent.                                                         |
 | Due Date    | 09-Dec-26                                                                                     |
 | Status      | complete                                                                                      |
-| Self Grade  | 100/100                                                                                       |
-| Notes       | - |
+| Self Grade  | 100/100                                                                           
 
+
+## References
+- getline(): https://cplusplus.com/reference/string/string/getline/
+- isalnum(): https://cplusplus.com/reference/cctype/isalnum/
+- isupper(): https://cplusplus.com/reference/cctype/isupper/
+- islower(): https://cplusplus.com/reference/cctype/islower/
+- Word list: https://github.com/danielmiessler/SecLists/blob/master/Passwords/Common-Credentials/Pwdb_top-100000.txt
